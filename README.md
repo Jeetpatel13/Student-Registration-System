@@ -4,8 +4,6 @@ A full-stack web app for managing students, courses and enrolments, built with R
 
 ## Screenshots
 
-## Screenshots
-
 <table>
   <tr>
     <td width="50%" align="center"><b>Home</b><br><img src="screenshots/home.jpeg" alt="Home page"></td>

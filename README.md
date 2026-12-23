@@ -4,25 +4,22 @@ A full-stack web app for managing students, courses and enrolments, built with R
 
 ## Screenshots
 
-### Home
+## Screenshots
 
-![Home page](screenshots/home.jpeg)
-
-### Create account
-
-![Create account page](screenshots/signup.jpeg)
-
-### Students
-
-![Students page](screenshots/students.jpeg)
-
-### Courses
-
-![Courses page](screenshots/courses.jpeg)
-
-### Enrolments
-
-![Enrolments page](screenshots/enrolment.jpeg)
+<table>
+  <tr>
+    <td width="50%" align="center"><b>Home</b><br><img src="screenshots/home.jpeg" alt="Home page"></td>
+    <td width="50%" align="center"><b>Create account</b><br><img src="screenshots/signup.jpeg" alt="Create account page"></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><b>Students</b><br><img src="screenshots/students.jpeg" alt="Students page"></td>
+    <td width="50%" align="center"><b>Courses</b><br><img src="screenshots/courses.jpeg" alt="Courses page"></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><b>Enrolments</b><br><img src="screenshots/enrolment.jpeg" alt="Enrolments page"></td>
+    <td width="50%"></td>
+  </tr>
+</table>
 
 ## Features
 
